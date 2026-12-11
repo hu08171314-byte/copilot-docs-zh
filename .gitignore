@@ -1,0 +1,4 @@
+content/
+fetch_failures.json
+fetch_index_failures.json
+__pycache__/
